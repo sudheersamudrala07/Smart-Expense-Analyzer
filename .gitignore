@@ -1,0 +1,25 @@
+
+# Node
+node_modules/
+dist/
+
+# Java
+target/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
